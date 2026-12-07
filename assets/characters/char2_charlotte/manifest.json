@@ -1,0 +1,2555 @@
+{
+  "character_id": "char2_charlotte",
+  "display_name": "Charlotte (Baroque Rose Chevalier)",
+  "reference_source": "ref/char2.png",
+  "target_screen_resolution": [
+    1366,
+    768
+  ],
+  "cell_resolution": [
+    512,
+    512
+  ],
+  "standing_height_px": 362,
+  "ground_baseline_y": 466,
+  "total_animations": 25,
+  "total_frames": 212,
+  "portrait": "portrait_hd.png",
+  "model_source": "dev_assets/models/char2_charlotte/char2_charlotte.blend",
+  "model_glb": "dev_assets/models/char2_charlotte/char2_charlotte.glb",
+  "sheets": [
+    {
+      "file": "sheet_01_locomotion.png",
+      "width": 4096,
+      "height": 3584,
+      "frames": 52
+    },
+    {
+      "file": "sheet_02_aerial_evade.png",
+      "width": 4096,
+      "height": 2048,
+      "frames": 32
+    },
+    {
+      "file": "sheet_03_light_med_attacks.png",
+      "width": 4096,
+      "height": 2560,
+      "frames": 34
+    },
+    {
+      "file": "sheet_04_heavy_kicks_grab.png",
+      "width": 4096,
+      "height": 2560,
+      "frames": 32
+    },
+    {
+      "file": "sheet_05_specials_super_vfx.png",
+      "width": 4096,
+      "height": 4096,
+      "frames": 42
+    },
+    {
+      "file": "sheet_06_damage_victory.png",
+      "width": 4096,
+      "height": 2048,
+      "frames": 20
+    }
+  ],
+  "animations": {
+    "selection": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 8,
+      "frame_duration_ms": 100,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "fighting_stance": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 8,
+      "frame_duration_ms": 90,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "turning_around": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 6,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "walking_forwards": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 8,
+      "frame_duration_ms": 75,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "walking_backwards": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 8,
+      "frame_duration_ms": 80,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "running": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 8,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "crouching_ducking": {
+      "sheet": "sheet_01_locomotion.png",
+      "frame_count": 6,
+      "frame_duration_ms": 70,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "jump_neutral": {
+      "sheet": "sheet_02_aerial_evade.png",
+      "frame_count": 8,
+      "frame_duration_ms": 70,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "jump_forwards": {
+      "sheet": "sheet_02_aerial_evade.png",
+      "frame_count": 8,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "jump_backwards": {
+      "sheet": "sheet_02_aerial_evade.png",
+      "frame_count": 8,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "ground_roll": {
+      "sheet": "sheet_02_aerial_evade.png",
+      "frame_count": 8,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "light_thrust_standing": {
+      "sheet": "sheet_03_light_med_attacks.png",
+      "frame_count": 8,
+      "frame_duration_ms": 55,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "light_thrust_crouching": {
+      "sheet": "sheet_03_light_med_attacks.png",
+      "frame_count": 8,
+      "frame_duration_ms": 55,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "light_thrust_jumping": {
+      "sheet": "sheet_03_light_med_attacks.png",
+      "frame_count": 8,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "medium_slash_standing": {
+      "sheet": "sheet_03_light_med_attacks.png",
+      "frame_count": 10,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_thrust"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "hard_slash_standing": {
+      "sheet": "sheet_04_heavy_kicks_grab.png",
+      "frame_count": 10,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_slash"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_slash"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_slash"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_slash"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "kicks_standing_crouching": {
+      "sheet": "sheet_04_heavy_kicks_grab.png",
+      "frame_count": 8,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "grab_throw": {
+      "sheet": "sheet_04_heavy_kicks_grab.png",
+      "frame_count": 8,
+      "frame_duration_ms": 70,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "block_clash": {
+      "sheet": "sheet_04_heavy_kicks_grab.png",
+      "frame_count": 6,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "clash_spark"
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "clash_spark"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "clash_spark"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "special_power_gradation": {
+      "sheet": "sheet_05_specials_super_vfx.png",
+      "frame_count": 10,
+      "frame_duration_ms": 65,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_power_gradation"
+        }
+      ]
+    },
+    "special_tri_slash": {
+      "sheet": "sheet_05_specials_super_vfx.png",
+      "frame_count": 10,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_tri_slash"
+        }
+      ]
+    },
+    "special_splash_fount": {
+      "sheet": "sheet_05_specials_super_vfx.png",
+      "frame_count": 10,
+      "frame_duration_ms": 55,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 2048,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_splash_fount"
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 2560,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "super_crystal_rose": {
+      "sheet": "sheet_05_specials_super_vfx.png",
+      "frame_count": 12,
+      "frame_duration_ms": 60,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 3072,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 3584,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 3584,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 10,
+          "x": 1024,
+          "y": 3584,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        },
+        {
+          "index": 11,
+          "x": 1536,
+          "y": 3584,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "charlotte_crystal_rose"
+        }
+      ]
+    },
+    "hitstun_knockdown_ko": {
+      "sheet": "sheet_06_damage_victory.png",
+      "frame_count": 10,
+      "frame_duration_ms": 75,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 0,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 512,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        }
+      ]
+    },
+    "victory_taunt": {
+      "sheet": "sheet_06_damage_victory.png",
+      "frame_count": 10,
+      "frame_duration_ms": 85,
+      "cell_size": [
+        512,
+        512
+      ],
+      "ground_pivot": [
+        256,
+        466
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "x": 0,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 1,
+          "x": 512,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 2,
+          "x": 1024,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 3,
+          "x": 1536,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": null
+        },
+        {
+          "index": 4,
+          "x": 2048,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        },
+        {
+          "index": 5,
+          "x": 2560,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        },
+        {
+          "index": 6,
+          "x": 3072,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        },
+        {
+          "index": 7,
+          "x": 3584,
+          "y": 1024,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        },
+        {
+          "index": 8,
+          "x": 0,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        },
+        {
+          "index": 9,
+          "x": 512,
+          "y": 1536,
+          "w": 512,
+          "h": 512,
+          "pivot_x": 256,
+          "pivot_y": 466,
+          "vfx": "victory_petals"
+        }
+      ]
+    }
+  }
+}
