@@ -6,6 +6,13 @@ v0.00.0.2:
 - Stage 2 "Vermilion Shrine" (storm cliff + vermilion/gold shrine) rebuilt at target resolution: layer 1 (storm cliff, shimenawa rope, glowing glyphs) 1700x768, layer 2 (shrine, jade crystals, two guardian statues, slabs, blood trail) 2048x768 alpha, 3 lightning strips x 4 frames, 8-frame shrine front loop (mist, doorway flicker, shide, embers).
 - New procedural stage pipeline (dev_assets/pipeline/stages): height-field 3D base -> normal/displacement maps -> supersampled vector shapes -> procedural brushwork -> toon shading -> post. Dev passes (albedo/normal/displacement/emissive/specular) in dev_assets/stages. Assets in assets/stages. Rebuild with: python3 dev_assets/pipeline/stages/build_stages.py <repo_root> [1|2|all]
 
+v0.00.0.3:
+- Reproduced both playable characters from ref/char1.png (Hanzo Hattori) and ref/char2.png (Charlotte) at target resolution (1366x768 SSF4 character scale: 512x512 RGBA cells, ~362px standing height, ground baseline locked at y=466) in the target Oriental-Gothic vibrant anime art direction.
+- High-poly seamless watertight rigged 3D base models (zero detached limbs, zero floating parts) with 54-60+ bone hierarchical Armatures, analytical 2-bone Foot IK (no gliding feet), and secondary cloth/scarf/hair/skirt physics chains saved in dev_assets/models/char1_hanzo/ and dev_assets/models/char2_charlotte/ (.blend, .glb, .obj/.mtl) plus 5-angle close-up beauty turnarounds in dev_assets/turntables/.
+- Baked 2048x2048 painterly multi-channel PBR/toon texture atlases (Albedo, Normal, Roughness, Specular, Displacement, Emissive) per character following texture_style_examples and target-style-visual aesthetics.
+- Implemented Blender EEVEE Shader-to-RGB vibrant anime cel-painterly shading, uniform 3-point fighting-game studio lighting, thin dynamic-weight inverted-hull outlines, and Chinese-MMO-inspired HDR combat VFX (sword crescents, rapier lances, Baku'en Ryuu flame dragon pillar, Shizune smoke/seal & shurikens, Power Gradation pillar, Tri-Slash prism, Splash Fount volley, Crystal Rose starburst & petals).
+- Rendered and organized 12 hardware-friendly (<=4096px) HD spritesheets (6 sheets per character), HD character portraits, and complete JSON frame/pivot/timing manifests in assets/characters/char1_hanzo/ (25 animations, 210 frames) and assets/characters/char2_charlotte/ (25 animations, 212 frames). Rebuild scripts in dev_assets/pipeline/.
+
 [Important: do NOT change anything below this line in the following document.]
 
 # Project summary:
