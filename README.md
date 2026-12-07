@@ -1,6 +1,9 @@
 v0.00.0.1:
 - The very basic implementation. It doesn't follow the quality standards of the project yet, so the improvements are required to raise the project to the professional game development standards, as per the design direction and the constraints.
 
+v0.00.0.2:
+- Stage 1 "Gallows Hollow" (skull-moon night forest) rebuilt at target resolution (1366x768 viewport): parallax sky layer 1700x768, alpha foreground layer 2048x768, 8-frame animated gallows corpse + crow sheet. Built with the new procedural stage pipeline (height-field 3D base -> normal/displacement maps -> vector shapes -> procedural brushwork -> toon shading -> post). Pipeline scripts in dev_assets/pipeline/stages, dev passes in dev_assets/stages.
+
 [Important: do NOT change anything below this line in the following document.]
 
 # Project summary:

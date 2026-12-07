@@ -1,0 +1,47 @@
+{
+ "id": "stage1_gallows_hollow",
+ "name": "Gallows Hollow",
+ "viewport": [
+  1366,
+  768
+ ],
+ "layers": [
+  {
+   "file": "stage1_layer0_sky.png",
+   "size": [
+    1700,
+    768
+   ],
+   "parallax": 0.5,
+   "kind": "background"
+  },
+  {
+   "file": "stage1_layer1_foreground.png",
+   "size": [
+    2048,
+    768
+   ],
+   "parallax": 1.0,
+   "kind": "foreground-alpha"
+  }
+ ],
+ "animations": [
+  {
+   "file": "stage1_anim_gallows_corpse_sheet.png",
+   "frame_w": 460,
+   "frame_h": 230,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "fps": 9,
+   "loop": true,
+   "place_x": 790,
+   "place_y": 285,
+   "layer": "stage1_layer1_foreground",
+   "rope_anchor": [
+    955,
+    301
+   ]
+  }
+ ]
+}
