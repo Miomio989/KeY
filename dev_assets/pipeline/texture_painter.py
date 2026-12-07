@@ -141,7 +141,7 @@ def make_face_char1():
         ]
         dr.polygon(pts_sclera, fill=(242, 238, 236))
         # Fierce dark upper lash & brow
-        dr.line([pts_sclera[0], pts_sclera[1], pts_sclera[2]], fill=(18, 14, 22), width=7)
+        dr.line([pts_sclera[0], pts_sclera[1], pts_sclera[2]], fill=(16, 12, 20), width=9)
         dr.line([(ex - side * 38, ey - 22), (ex + side * 42, ey - 32)], fill=(25, 22, 28), width=8)
         # Crimson-amber piercing anime iris
         ir = 14
@@ -312,79 +312,60 @@ def make_skin_tile(char_id):
 
 
 def make_armor_tile(char_id):
-    """Hand-painted forged armor plate with engraved borders & specular brushwork (sample1..3 style)."""
+    """Silky hand-painted forged armor plate with clean gold borders & anisotropic brushed sheen."""
     yy, xx = np.mgrid[0:TILE, 0:TILE].astype(np.float32) / TILE
-    b = painterly_brush_field(TILE, TILE, seed=130 if char_id == "char1" else 230)
-    scratches = fbm_noise(TILE, TILE, (16, 40, 96), (0.4, 0.35, 0.25), seed=333, aniso_x=3.5, aniso_y=0.6)
+    b = gaussian_filter(painterly_brush_field(TILE, TILE, seed=130 if char_id == "char1" else 230), sigma=2.2)
+    brushed = gaussian_filter(fbm_noise(TILE, TILE, (8, 20, 48), (0.5, 0.3, 0.2), seed=333, aniso_x=0.6, aniso_y=2.8), sigma=1.2)
 
-    # Border trim & panel bevels
-    border = ((xx < 0.09) | (xx > 0.91) | (yy < 0.09) | (yy > 0.91)).astype(np.float32)
-    inner_line = ((np.abs(xx - 0.11) < 0.014) | (np.abs(xx - 0.89) < 0.014) |
-                  (np.abs(yy - 0.11) < 0.014) | (np.abs(yy - 0.89) < 0.014)).astype(np.float32)
-    flute = 0.5 + 0.5 * np.sin(xx * math.pi * 10.0)
-    dome = np.clip(1.0 - np.sqrt((xx - 0.5) ** 2 + (yy - 0.42) ** 2) * 1.4, 0, 1)
+    border = ((xx < 0.075) | (xx > 0.925) | (yy < 0.075) | (yy > 0.925)).astype(np.float32)
+    inner_line = ((np.abs(xx - 0.09) < 0.012) | (np.abs(xx - 0.91) < 0.012) |
+                  (np.abs(yy - 0.09) < 0.012) | (np.abs(yy - 0.91) < 0.012)).astype(np.float32)
+    dome = np.clip(1.0 - np.sqrt(((xx - 0.5) * 1.15) ** 2 + ((yy - 0.42) * 1.15) ** 2) * 1.25, 0, 1)
 
     if char_id == "char1":
-        # Hanzo: Dark midnight-teal forged steel plate + hammered burnished gold trim & brass rivets
-        c_dk = np.array([0.07, 0.14, 0.19], dtype=np.float32)
-        c_md = np.array([0.16, 0.29, 0.34], dtype=np.float32)
-        c_hi = np.array([0.36, 0.54, 0.58], dtype=np.float32)
-        g_dk = np.array([0.48, 0.32, 0.10], dtype=np.float32)
-        g_hi = np.array([0.96, 0.78, 0.34], dtype=np.float32)
+        # Hanzo: Silky dark midnight-teal lacquered shinobi armor + rich antique burnished gold border
+        c_dk = np.array([0.05, 0.11, 0.15], dtype=np.float32)
+        c_md = np.array([0.13, 0.25, 0.30], dtype=np.float32)
+        c_hi = np.array([0.30, 0.48, 0.52], dtype=np.float32)
+        g_dk = np.array([0.52, 0.34, 0.09], dtype=np.float32)
+        g_hi = np.array([0.98, 0.80, 0.32], dtype=np.float32)
 
-        t = np.clip(0.35 * dome + 0.45 * b + 0.20 * scratches, 0, 1)
+        t = np.clip(0.55 * dome + 0.30 * b + 0.15 * brushed, 0, 1)
         alb = lerp_rgb(c_dk, c_md, t)
-        alb = lerp_rgb(alb, c_hi, np.clip((dome * 0.7 + scratches * 0.5 - 0.55) * 2.5, 0, 1))
-        gold = lerp_rgb(g_dk, g_hi, np.clip(0.35 + 0.5 * b + 0.25 * dome, 0, 1))
+        alb = lerp_rgb(alb, c_hi, np.clip((dome * 0.85 + brushed * 0.25 - 0.68) * 2.6, 0, 1))
+        gold = lerp_rgb(g_dk, g_hi, np.clip(0.35 + 0.45 * b + 0.25 * dome, 0, 1))
         alb = alb * (1.0 - border[..., None]) + gold * border[..., None]
-        alb *= (1.0 - 0.55 * inner_line[..., None])
+        alb *= (1.0 - 0.50 * inner_line[..., None])
 
-        # Draw metallic rivets along armor border
         im = Image.fromarray(np.clip(alb * 255, 0, 255).astype(np.uint8))
         dr = ImageDraw.Draw(im)
-        for rx in np.linspace(0.14, 0.86, 6):
-            for ry in [0.045, 0.955]:
+        for rx in np.linspace(0.14, 0.86, 5):
+            for ry in [0.038, 0.962]:
                 px, py = int(rx * TILE), int(ry * TILE)
-                dr.ellipse([px - 9, py - 9, px + 9, py + 9], fill=(245, 212, 118), outline=(58, 36, 14), width=3)
-                dr.ellipse([px - 5, py - 5, px, py], fill=(255, 248, 215))
-        # Large signature shoulder boss emblem (from char1.png!)
-        cx, cy = TILE // 2, TILE // 2
-        dr.ellipse([cx - 48, cy - 48, cx + 48, cy + 48], fill=(198, 152, 62), outline=(42, 30, 16), width=5)
-        dr.ellipse([cx - 34, cy - 34, cx + 34, cy + 34], fill=(242, 206, 112))
-        dr.ellipse([cx - 18, cy - 22, cx + 8, cy + 4], fill=(255, 246, 200))
+                dr.ellipse([px - 7, py - 7, px + 7, py + 7], fill=(248, 216, 118), outline=(58, 36, 14), width=2)
         alb = np.asarray(im, dtype=np.float32) / 255.0
 
-        height = 0.45 + 0.18 * b + 0.20 * border - 0.18 * inner_line + 0.28 * np.exp(-(((xx - 0.5) / 0.10) ** 2 + ((yy - 0.5) / 0.10) ** 2))
-        rough = np.clip(0.30 - 0.12 * border - 0.08 * scratches, 0.12, 0.52)
-        spec = np.clip(0.78 + 0.20 * border, 0, 1)
+        height = 0.48 + 0.10 * b + 0.22 * border - 0.16 * inner_line
+        rough = np.clip(0.28 - 0.10 * border - 0.06 * dome, 0.12, 0.45)
+        spec = np.clip(0.80 + 0.18 * border, 0, 1)
     else:
-        # Charlotte: Gleaming gothic-baroque silver-steel plate with sapphire-cool reflections & gold filigree!
-        c_dk = np.array([0.24, 0.30, 0.44], dtype=np.float32)
-        c_md = np.array([0.66, 0.74, 0.86], dtype=np.float32)
-        c_hi = np.array([0.96, 0.98, 1.00], dtype=np.float32)
-        g_dk = np.array([0.56, 0.40, 0.12], dtype=np.float32)
-        g_hi = np.array([1.00, 0.86, 0.42], dtype=np.float32)
+        # Charlotte: Polished mirror-bright baroque silver-steel plate with refined royal-gold trim
+        c_dk = np.array([0.28, 0.35, 0.50], dtype=np.float32)
+        c_md = np.array([0.72, 0.79, 0.90], dtype=np.float32)
+        c_hi = np.array([0.98, 0.99, 1.00], dtype=np.float32)
+        g_dk = np.array([0.58, 0.42, 0.12], dtype=np.float32)
+        g_hi = np.array([1.00, 0.88, 0.44], dtype=np.float32)
 
-        t = np.clip(0.42 * dome + 0.25 * flute + 0.33 * b, 0, 1)
+        t = np.clip(0.55 * dome + 0.30 * b + 0.15 * brushed, 0, 1)
         alb = lerp_rgb(c_dk, c_md, t)
-        alb = lerp_rgb(alb, c_hi, np.clip((dome * 0.65 + flute * 0.35 + scratches * 0.25 - 0.68) * 3.0, 0, 1))
-        gold = lerp_rgb(g_dk, g_hi, np.clip(0.35 + 0.5 * b + 0.25 * dome, 0, 1))
+        alb = lerp_rgb(alb, c_hi, np.clip((dome * 0.85 + brushed * 0.25 - 0.65) * 2.8, 0, 1))
+        gold = lerp_rgb(g_dk, g_hi, np.clip(0.35 + 0.45 * b + 0.25 * dome, 0, 1))
         alb = alb * (1.0 - border[..., None]) + gold * border[..., None]
-        alb *= (1.0 - 0.48 * inner_line[..., None])
+        alb *= (1.0 - 0.45 * inner_line[..., None])
 
-        # Baroque gothic scrollwork & fleur-de-lis crest in center
-        im = Image.fromarray(np.clip(alb * 255, 0, 255).astype(np.uint8))
-        dr = ImageDraw.Draw(im)
-        cx, cy = TILE // 2, TILE // 2
-        dr.polygon([(cx, cy - 75), (cx + 22, cy - 15), (cx + 55, cy - 30), (cx + 25, cy + 25),
-                    (cx, cy + 70), (cx - 25, cy + 25), (cx - 55, cy - 30), (cx - 22, cy - 15)],
-                   fill=(235, 198, 88), outline=(72, 52, 22), width=4)
-        dr.ellipse([cx - 14, cy - 14, cx + 14, cy + 14], fill=(42, 118, 224), outline=(255, 240, 165), width=3)
-        alb = np.asarray(im, dtype=np.float32) / 255.0
-
-        height = 0.45 + 0.22 * flute + 0.22 * border - 0.16 * inner_line + 0.12 * b
-        rough = np.clip(0.18 - 0.06 * dome + 0.06 * (1.0 - scratches), 0.07, 0.38)
-        spec = np.clip(0.92 + 0.08 * dome, 0, 1)
+        height = 0.48 + 0.10 * b + 0.22 * border - 0.15 * inner_line
+        rough = np.clip(0.16 - 0.06 * dome, 0.07, 0.32)
+        spec = np.clip(0.94 + 0.06 * dome, 0, 1)
     return alb, height, rough, spec, np.zeros((TILE, TILE, 3), dtype=np.float32)
 
 
@@ -431,30 +412,29 @@ def make_primary_cloth(char_id):
 
 def make_secondary_cloth(char_id):
     yy, xx = np.mgrid[0:TILE, 0:TILE].astype(np.float32) / TILE
-    b = painterly_brush_field(TILE, TILE, seed=150 if char_id == "char1" else 250, angle_vertical=True)
-    ripples = 0.5 + 0.5 * np.sin(yy * math.pi * 12.0 + xx * 4.0 + b * 2.5)
+    b = gaussian_filter(painterly_brush_field(TILE, TILE, seed=150 if char_id == "char1" else 250, angle_vertical=True), sigma=2.5)
+    drape = 0.5 + 0.5 * np.sin(xx * math.pi * 6.0 + b * 2.0)
     if char_id == "char1":
-        # Hanzo's iconic dramatic vibrant crimson-vermilion shinobi scarf!
-        c_shd = np.array([0.36, 0.04, 0.08], dtype=np.float32)
-        c_mid = np.array([0.82, 0.10, 0.12], dtype=np.float32)
-        c_hi = np.array([1.00, 0.28, 0.20], dtype=np.float32)
-        t = np.clip(0.45 * ripples + 0.55 * b, 0, 1)
+        # Silky vibrant crimson-vermilion shinobi scarf (rich longitudinal folds, zero horizontal striping!)
+        c_shd = np.array([0.42, 0.03, 0.06], dtype=np.float32)
+        c_mid = np.array([0.86, 0.09, 0.11], dtype=np.float32)
+        c_hi = np.array([1.00, 0.30, 0.20], dtype=np.float32)
+        t = np.clip(0.45 * drape + 0.55 * b, 0, 1)
         alb = lerp_rgb(c_shd, c_mid, t)
-        alb = lerp_rgb(alb, c_hi, np.clip((t - 0.60) * 2.5, 0, 1))
-        height = 0.40 + 0.35 * ripples + 0.20 * b
-        rough = np.full((TILE, TILE), 0.54, dtype=np.float32)
-        spec = np.full((TILE, TILE), 0.42, dtype=np.float32)
+        alb = lerp_rgb(alb, c_hi, np.clip((t - 0.62) * 2.6, 0, 1))
+        height = 0.42 + 0.28 * drape + 0.15 * b
+        rough = np.full((TILE, TILE), 0.52, dtype=np.float32)
+        spec = np.full((TILE, TILE), 0.38, dtype=np.float32)
     else:
-        # Charlotte: Rich crimson-rose & deep royal velvet sash / inner cape trim
-        c_shd = np.array([0.28, 0.04, 0.14], dtype=np.float32)
-        c_mid = np.array([0.68, 0.12, 0.28], dtype=np.float32)
-        c_hi = np.array([0.95, 0.34, 0.48], dtype=np.float32)
-        t = np.clip(0.45 * ripples + 0.55 * b, 0, 1)
+        c_shd = np.array([0.30, 0.04, 0.14], dtype=np.float32)
+        c_mid = np.array([0.72, 0.14, 0.30], dtype=np.float32)
+        c_hi = np.array([0.96, 0.38, 0.52], dtype=np.float32)
+        t = np.clip(0.45 * drape + 0.55 * b, 0, 1)
         alb = lerp_rgb(c_shd, c_mid, t)
-        alb = lerp_rgb(alb, c_hi, np.clip((t - 0.62) * 2.5, 0, 1))
-        height = 0.40 + 0.30 * ripples + 0.18 * b
-        rough = np.full((TILE, TILE), 0.50, dtype=np.float32)
-        spec = np.full((TILE, TILE), 0.46, dtype=np.float32)
+        alb = lerp_rgb(alb, c_hi, np.clip((t - 0.62) * 2.6, 0, 1))
+        height = 0.42 + 0.24 * drape + 0.14 * b
+        rough = np.full((TILE, TILE), 0.48, dtype=np.float32)
+        spec = np.full((TILE, TILE), 0.42, dtype=np.float32)
     return alb, height, rough, spec, np.zeros((TILE, TILE, 3), dtype=np.float32)
 
 

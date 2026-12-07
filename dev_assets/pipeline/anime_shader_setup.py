@@ -102,7 +102,7 @@ def build_ortho_camera(scene, ortho_scale=2.55, target_z=0.92, distance=8.0, yaw
     return cam
 
 
-def create_anime_pbr_material(name, tex_dir, char_id, metallic_boost=0.0, shadow_tint=(0.32, 0.25, 0.44)):
+def create_anime_pbr_material(name, tex_dir, char_id, metallic_boost=0.0, shadow_tint=(0.32, 0.25, 0.44), spec_strength=0.45):
     """
     Vibrant Pixiv/Danbooru Anime-Illustration Shader using EEVEE Shader-to-RGB +
     Hand-Painted 2K Albedo, Normal, Roughness, Specular, Displacement & Emissive Maps.
@@ -224,7 +224,7 @@ def create_anime_pbr_material(name, tex_dir, char_id, metallic_boost=0.0, shadow
 
     add_spec = nodes.new("ShaderNodeMixRGB")
     add_spec.blend_type = 'ADD'
-    add_spec.inputs["Fac"].default_value = 0.55
+    add_spec.inputs["Fac"].default_value = spec_strength
     add_spec.location = (860, 120)
     links.new(add_rim.outputs["Color"], add_spec.inputs["Color1"])
     links.new(spec_ramp.outputs["Color"], add_spec.inputs["Color2"])
