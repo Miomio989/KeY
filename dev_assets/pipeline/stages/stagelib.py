@@ -76,7 +76,7 @@ def fbm(h, w, cell=128, octaves=5, seed=0, gain=0.5, ax=1.0, ay=1.0):
     return np.clip((acc - lo) / (hi - lo + 1e-9), 0, 1)
 
 
-def wave_noise(h, w, phase, nwaves=56, kmin=0.004, kmax=0.07, seed=0, harmonics=(-2, -1, 1, 2), vscale=1.0):
+def wave_noise(h, w, phase, nwaves=56, kmin=0.004, kmax=0.07, seed=0, harmonics=(-2, -1, 1, 2), vscale=1.0, falloff=0.75):
     """Perfectly looping cloud-like noise: sum of travelling plane waves with integer temporal harmonics."""
     r = np.random.default_rng(seed)
     yy, xx = np.mgrid[0:h, 0:w].astype(F32)
@@ -87,7 +87,7 @@ def wave_noise(h, w, phase, nwaves=56, kmin=0.004, kmax=0.07, seed=0, harmonics=
         th = r.uniform(0, 2 * math.pi)
         ph = r.uniform(0, 2 * math.pi)
         m = int(r.choice(harmonics))
-        amp = (k / kmin) ** -0.75
+        amp = (k / kmin) ** -falloff
         acc += amp * np.sin(k * (xx * math.cos(th) + yy * vscale * math.sin(th)) + ph + 2 * math.pi * m * phase)
         tot += amp * amp
     acc /= math.sqrt(tot / 2.0)

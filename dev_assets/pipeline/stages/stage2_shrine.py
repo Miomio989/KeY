@@ -454,10 +454,10 @@ def build_shrine_anim(out):
     door = (224, 120)  # doorway centre in frame coords
     for k in range(8):
         ph = k / 8
-        n = wave_noise(fh, fw, ph, nwaves=60, kmin=0.006, kmax=0.055, seed=5, vscale=1.9)
-        n2 = wave_noise(fh, fw, ph, nwaves=60, kmin=0.02, kmax=0.12, seed=6, vscale=1.5)
-        prof = smoothstep(85, 190, yy) * (1 - smoothstep(236, 250, yy)) * smoothstep(0, 70, xx) * smoothstep(fw, fw - 70, xx)
-        dens = np.clip((0.62 * n + 0.38 * n2 - 0.10) * 2.5, 0, 1) * prof
+        n = wave_noise(fh, fw, ph, nwaves=70, kmin=0.010, kmax=0.060, seed=5, vscale=1.9, falloff=0.2)
+        n2 = wave_noise(fh, fw, ph, nwaves=70, kmin=0.025, kmax=0.12, seed=6, vscale=1.5, falloff=0.2)
+        prof = smoothstep(85, 190, yy) * (1 - smoothstep(200, 246, yy)) * smoothstep(0, 70, xx) * smoothstep(fw, fw - 70, xx)
+        dens = ndi.gaussian_filter(np.clip((0.62 * n + 0.38 * n2 - 0.27) * 2.7, 0, 1), 1.5) * prof
         ma = smoothstep(0.04, 0.9, dens) * 0.96
         nrm = compute_normals(ndi.gaussian_filter(dens, 2.0) * 34, 1, 3, 0.6)
         dif = np.clip(nrm[..., 0] * -0.3 + nrm[..., 1] * -0.7 + nrm[..., 2] * 0.65, 0, 1)
