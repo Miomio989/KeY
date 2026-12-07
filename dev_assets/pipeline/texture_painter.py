@@ -203,7 +203,7 @@ def make_face_char2():
     # Expressive large royal anime eyes (sapphire-emerald crystalline gradient!)
     for side in (-1, 1):
         ex = int((0.5 + side * 0.155) * TILE)
-        ey = int(0.455 * TILE)
+        ey = int(0.475 * TILE)
         # Soft eyelid crease shadow
         dr.arc([ex - 44, ey - 38, ex + 44, ey + 18], start=200, end=340, fill=(165, 110, 98), width=4)
         # Sclera
@@ -219,8 +219,8 @@ def make_face_char2():
         # Upper sclera shadow band (classic Pixiv anime depth)
         dr.polygon([sclera[0], sclera[1], sclera[2], (ex + side * 36, ey - 4), (ex - side * 34, ey - 2)], fill=(208, 212, 232))
         # Lush sapphire-violet-aqua anime iris
-        dr.ellipse([ex - 21, ey - 21, ex + 21, ey + 22], fill=(32, 62, 138), outline=(20, 26, 56), width=3)
-        dr.ellipse([ex - 17, ey - 11, ex + 17, ey + 20], fill=(55, 128, 212))
+        dr.ellipse([ex - 24, ey - 24, ex + 24, ey + 25], fill=(32, 62, 138), outline=(20, 26, 56), width=3)
+        dr.ellipse([ex - 19, ey - 12, ex + 19, ey + 23], fill=(55, 128, 212))
         dr.ellipse([ex - 13, ey + 2, ex + 13, ey + 18], fill=(118, 205, 245))
         # Deep jewel pupil
         dr.ellipse([ex - 9, ey - 8, ex + 9, ey + 9], fill=(18, 22, 48))
@@ -242,7 +242,7 @@ def make_face_char2():
 
     # Aristocratic rose-tinted anime lips
     mx, my = TILE // 2, int(0.695 * TILE)
-    dr.polygon([(mx - 28, my), (mx - 10, my - 9), (mx, my - 5), (mx + 10, my - 9), (mx + 28, my), (mx, my + 12)], fill=(218, 108, 112))
+    dr.polygon([(mx - 34, my), (mx - 12, my - 9), (mx, my - 5), (mx + 12, my - 9), (mx + 34, my), (mx, my + 11)], fill=(218, 108, 112))
     dr.line([(mx - 27, my), (mx, my + 2), (mx + 27, my)], fill=(148, 62, 72), width=3)
     dr.ellipse([mx - 9, my + 2, mx + 9, my + 9], fill=(250, 185, 185))
 

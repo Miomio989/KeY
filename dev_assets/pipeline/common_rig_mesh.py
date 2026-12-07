@@ -224,13 +224,13 @@ def build_seamless_body_mesh(name, proportions):
     add_sculpted_tube(bm, [
         (hc + Vector((0, -hr * 0.06, hr * 0.20)), hr * 0.88, hr * 0.92),
         (hc + Vector((0, -hr * 0.12, -hr * 0.15)), hr * 0.78, hr * 0.84),
-        (hc + Vector((0, -hr * 0.16, -hr * 0.58)), hr * 0.52, hr * 0.62),
-        (hc + Vector((0, -hr * 0.24, -hr * 0.88)), hr * 0.22, hr * 0.26),
+        (hc + Vector((0, -hr * 0.14, -hr * 0.54)), hr * 0.44, hr * 0.56),
+        (hc + Vector((0, -hr * 0.20, -hr * 0.86)), hr * 0.17, hr * 0.22),
     ], segs=20)
     # Refined anime nose bridge
     add_sculpted_tube(bm, [
         (hc + Vector((0, -hr * 0.90, 0.010)), 0.012, 0.014),
-        (hc + Vector((0, -hr * 1.06, -0.028)), 0.010, 0.012),
+        (hc + Vector((0, -hr * 0.96, -0.024)), 0.008, 0.009),
         (hc + Vector((0, -hr * 0.92, -0.042)), 0.011, 0.010),
     ], segs=10)
     # Ears
