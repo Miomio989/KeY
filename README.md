@@ -13,6 +13,11 @@ v0.00.0.3:
 - Implemented Blender EEVEE Shader-to-RGB vibrant anime cel-painterly shading, uniform 3-point fighting-game studio lighting, thin dynamic-weight inverted-hull outlines, and Chinese-MMO-inspired HDR combat VFX (sword crescents, rapier lances, Baku'en Ryuu flame dragon pillar, Shizune smoke/seal & shurikens, Power Gradation pillar, Tri-Slash prism, Splash Fount volley, Crystal Rose starburst & petals).
 - Rendered and organized 12 hardware-friendly (<=4096px) HD spritesheets (6 sheets per character), HD character portraits, and complete JSON frame/pivot/timing manifests in assets/characters/char1_hanzo/ (25 animations, 210 frames) and assets/characters/char2_charlotte/ (25 animations, 212 frames). Rebuild scripts in dev_assets/pipeline/.
 
+v0.00.0.4 (work in progress - pushed iteratively):
+- Both characters rebuilt from scratch as seamless SDF (smooth-union) bodies polygonised with marching cubes: zero detached limbs, anatomically proportioned, stylised closer to ref/char1 (Hanzo: dark-teal hooded shinobi, gold limb armour, red scarf & sash) and ref/char2 (Charlotte: steel plate over black bodysuit, blue tabard with gold trim, heels, cup-hilt rapier). Armour is built as dilated shells of the same limb primitives, so plates always hug the body. New 49/60-bone rigs with secondary chains; models in dev_assets/models (.blend/.glb/.obj) + anime face decals; pipeline in dev_assets/pipeline_v2.
+- New motion system: all poses are authored in character space and solved with analytic 2-bone IK (legs and arms), toe-pivot foot anchoring (planted feet stay bit-exact on the floor, grounded relocations are auto-converted to stepping arcs), twist-minimising wrist solver, floor-penetration guard, PCHIP keyframing. Scarves, sashes, hair and tabard panels are simulated with verlet physics and body-capsule collision (no sine-wave swaying). `render_sprites_v2.py --check` reports planted-foot slip per animation.
+- Remade all movesets (shinobi low guard + reverse-grip katana / fencer en-garde lunge + rapier; kicks, rolls, flips, throws, specials, supers, KO, victory) and re-rendered the spritesheets (512x512 cells, max 32 frames per animation, 6 sheets per character).
+
 [Important: do NOT change anything below this line in the following document.]
 
 # Project summary:
