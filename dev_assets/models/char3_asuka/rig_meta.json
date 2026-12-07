@@ -1,36 +1,33 @@
 {
   "char_id": "char3_asuka",
+  "pipeline_version": "v4",
   "height": 1.68,
   "gender": "F",
+  "facial_shape_keys": [
+    "Basis",
+    "Blink",
+    "Fierce",
+    "Shout",
+    "Smirk",
+    "Wince"
+  ],
   "chains": {
-    "HairPonyL": {
+    "HairL": {
       "parent": "Head",
-      "stiff": 0.16,
+      "stiff": 0.18,
+      "damp": 0.88,
+      "n": 5
+    },
+    "HairR": {
+      "parent": "Head",
+      "stiff": 0.18,
+      "damp": 0.88,
+      "n": 5
+    },
+    "HairBack": {
+      "parent": "Head",
+      "stiff": 0.22,
       "damp": 0.9,
-      "n": 6
-    },
-    "HairPonyR": {
-      "parent": "Head",
-      "stiff": 0.16,
-      "damp": 0.9,
-      "n": 6
-    },
-    "HairBackL": {
-      "parent": "Head",
-      "stiff": 0.2,
-      "damp": 0.91,
-      "n": 4
-    },
-    "HairBackC": {
-      "parent": "Head",
-      "stiff": 0.2,
-      "damp": 0.91,
-      "n": 4
-    },
-    "HairBackR": {
-      "parent": "Head",
-      "stiff": 0.2,
-      "damp": 0.91,
       "n": 4
     }
   }
