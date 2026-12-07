@@ -1,0 +1,61 @@
+{
+  "char_id": "char2_charlotte",
+  "height": 1.72,
+  "gender": "F",
+  "chains": {
+    "HairL": {
+      "parent": "Head",
+      "stiff": 0.24,
+      "damp": 0.91,
+      "n": 3
+    },
+    "HairC": {
+      "parent": "Head",
+      "stiff": 0.24,
+      "damp": 0.91,
+      "n": 3
+    },
+    "HairR": {
+      "parent": "Head",
+      "stiff": 0.24,
+      "damp": 0.91,
+      "n": 3
+    },
+    "TabFL": {
+      "parent": "Pelvis",
+      "stiff": 0.22,
+      "damp": 0.9,
+      "n": 5
+    },
+    "TabFR": {
+      "parent": "Pelvis",
+      "stiff": 0.22,
+      "damp": 0.9,
+      "n": 5
+    },
+    "TabSL": {
+      "parent": "Pelvis",
+      "stiff": 0.22,
+      "damp": 0.9,
+      "n": 5
+    },
+    "TabSR": {
+      "parent": "Pelvis",
+      "stiff": 0.22,
+      "damp": 0.9,
+      "n": 5
+    },
+    "TabBL": {
+      "parent": "Pelvis",
+      "stiff": 0.2,
+      "damp": 0.9,
+      "n": 5
+    },
+    "TabBR": {
+      "parent": "Pelvis",
+      "stiff": 0.2,
+      "damp": 0.9,
+      "n": 5
+    }
+  }
+}

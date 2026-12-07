@@ -1,0 +1,31 @@
+{
+  "char_id": "char1_hanzo",
+  "height": 1.76,
+  "gender": "M",
+  "chains": {
+    "ScarfL": {
+      "parent": "Chest",
+      "stiff": 0.14,
+      "damp": 0.89,
+      "n": 5
+    },
+    "ScarfR": {
+      "parent": "Chest",
+      "stiff": 0.14,
+      "damp": 0.89,
+      "n": 5
+    },
+    "SashL": {
+      "parent": "Pelvis",
+      "stiff": 0.2,
+      "damp": 0.9,
+      "n": 3
+    },
+    "SashR": {
+      "parent": "Pelvis",
+      "stiff": 0.2,
+      "damp": 0.9,
+      "n": 3
+    }
+  }
+}
