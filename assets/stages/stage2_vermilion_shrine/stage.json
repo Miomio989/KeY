@@ -1,0 +1,73 @@
+{
+ "id": "stage2_vermilion_shrine",
+ "name": "Vermilion Shrine",
+ "viewport": [
+  1366,
+  768
+ ],
+ "layers": [
+  {
+   "file": "stage2_layer1_stormcliff.png",
+   "size": [
+    1700,
+    768
+   ],
+   "parallax": 0.5,
+   "kind": "background"
+  },
+  {
+   "file": "stage2_layer2_shrine.png",
+   "size": [
+    2048,
+    768
+   ],
+   "parallax": 1.0,
+   "kind": "foreground-alpha"
+  }
+ ],
+ "animations": [
+  {
+   "file": "stage2_anim_lightning_sheet.png",
+   "cell_w": 264,
+   "cell_h": 364,
+   "cols": 4,
+   "rows": 3,
+   "frames": 4,
+   "fps": 14,
+   "strips": [
+    {
+     "name": "left_lower",
+     "row": 0,
+     "x": 110,
+     "y": 300
+    },
+    {
+     "name": "left_upper",
+     "row": 1,
+     "x": 150,
+     "y": 40
+    },
+    {
+     "name": "right",
+     "row": 2,
+     "x": 1290,
+     "y": 110
+    }
+   ],
+   "layer": "stage2_layer1_stormcliff"
+  },
+  {
+   "file": "stage2_anim_shrine_front_sheet.png",
+   "frame_w": 450,
+   "frame_h": 250,
+   "cols": 4,
+   "rows": 2,
+   "frames": 8,
+   "fps": 8,
+   "loop": true,
+   "place_x": 800,
+   "place_y": 380,
+   "layer": "stage2_layer2_shrine"
+  }
+ ]
+}
